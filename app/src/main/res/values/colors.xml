@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="whale_blue">#2B6CE8</color>
+    <color name="whale_blue_dark">#1B4BB0</color>
+    <color name="whale_cyan">#57C8F2</color>
+    <color name="whale_bg">#F4F8FF</color>
+    <color name="whale_card">#FFFFFF</color>
+    <color name="whale_text">#12243D</color>
+    <color name="whale_text_dim">#6B7C93</color>
+    <color name="whale_bubble">#FFFFFF</color>
+    <color name="whale_user_bubble">#2B6CE8</color>
+    <color name="whale_warn">#E8A33D</color>
+    <color name="whale_danger">#E2503F</color>
+    <color name="whale_ok">#2FA36B</color>
+    <color name="whale_action_text">#8C9AAD</color>
+    <color name="whale_icon_bg">#E8F2FF</color>
+</resources>

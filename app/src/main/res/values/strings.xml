@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小鲸鱼娘</string>
+    <string name="service_label">小鲸鱼娘 · 屏幕操控</string>
+    <string name="service_desc">允许小鲸鱼娘读取屏幕上的内容，并代替你点击、滑动和输入。关闭后她就瞎了也动不了。</string>
+</resources>

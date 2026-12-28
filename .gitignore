@@ -1,0 +1,21 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 本地测试产物（APK / 截图）
+output/
+
+# 系统
+.DS_Store
+Thumbs.db

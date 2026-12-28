@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Whale" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/whale_blue</item>
+        <item name="colorPrimaryDark">@color/whale_blue_dark</item>
+        <item name="colorAccent">@color/whale_cyan</item>
+        <item name="android:windowBackground">@color/whale_bg</item>
+        <item name="android:statusBarColor">@color/whale_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/whale_text</item>
+    </style>
+
+    <style name="Theme.Whale.Translucent" parent="Theme.Whale">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.35</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+</resources>
